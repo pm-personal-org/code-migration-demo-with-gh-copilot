@@ -1,0 +1,12 @@
+services:
+  python-app:
+    build:
+      context: ./src/python-app
+    ports:
+      - "8000:8000"
+
+  csharp-app:
+    build:
+      context: ./src/csharp-app-complete
+    ports:
+      - "8080:8080"
